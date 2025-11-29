@@ -1,0 +1,5 @@
+{
+  "name": "webgpu-dataviz-engine",
+  "description": "A high-performance WebGPU foundation for 3D data visualization and scientific plotting.",
+  "requestFramePermissions": []
+}
